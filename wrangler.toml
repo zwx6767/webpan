@@ -1,0 +1,22 @@
+name = "u3-drive"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[[kv_namespaces]]
+binding = "META"
+id = "318740a793ab4246ac75e4be8db89763"
+
+[vars]
+# 只放非敏感值。访问密钥、密码绝不能写在这里。
+U3_ENDPOINT_0 = "https://u3.altare.global"
+U3_BUCKET_0   = "gbos"
+U3_REGION_0   = "auto"
+
+U3_ENDPOINT_1 = "https://u3.altare.global"
+U3_BUCKET_1   = "webpan"
+U3_REGION_1   = "auto"
+
+#第 3 个桶按需取消注释；不配置就不会显示
+U3_ENDPOINT_2 = "https://u3.altare.global"
+U3_BUCKET_2   = "website-982k"
+U3_REGION_2   = "auto"
